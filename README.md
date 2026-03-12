@@ -1,36 +1,35 @@
-# Art Institute of Chicago - Artwork Search Engine
+# Art Institute of Chicago - Artwork Search Engine 🎨
 
-A lightweight, responsive web application that allows users to explore the vast art collection of the Art Institute of Chicago. This project focuses on efficient API integration, data optimization, and a clean user interface.
+A sleek, high-performance web application that allows users to explore the vast art collection of the Art Institute of Chicago. This project focuses on API efficiency, mobile optimization, and clean UI design.
 
-## 🚀 Features
+## 🔗 Live Demo
+Check out the live application here: [https://xxlis.github.io/art-institute-search/](https://xxlis.github.io/art-institute-search/)
 
-- **Live Search:** Search through thousands of artworks by artist, title, or keyword.
-- **Optimized Data Fetching:** Uses a single, targeted API call per page to minimize data transfer—perfect for mobile users.
-- **Pagination:** "Load More" functionality to browse through large sets of results seamlessly.
-- **Detailed View:** Expandable sections for each artwork providing high-resolution images, origin details, and dimensions.
-- **Responsive Design:** A clean, accessible layout that works on both desktop and mobile devices.
+## 🚀 Key Features
 
-## 🛠️ Tech Stack
+- **Smart Search:** Instantly find artworks by artist, title, or specific keywords.
+- **Mobile-First Optimization:** - Reduced network payload by requesting only specific data fields.
+  - Consolidated multiple API requests into a **single fetch call** per page.
+- **Infinite Browsing:** Integrated pagination with a "Load More" feature for seamless exploration.
+- **Deep Dive View:** Uses the `<details>` semantic element to reveal high-resolution images, origin data, and physical dimensions.
+- **Responsive Grid:** A clean layout that adapts perfectly from smartphones to large desktop monitors.
 
-- **HTML5:** Semantic structure including `<details>` and `<summary>` for native interactive elements.
-- **CSS3:** Modern layout techniques (Grid/Flexbox) with a focus on readability.
-- **Vanilla JavaScript (ES6+):** - Asynchronous programming with `async/await`.
-  - Parallel API fetching using `Promise.all` for better performance.
-  - DOM manipulation and event handling.
+## 🛠️ Technical Implementation
 
-## 📖 What I Learned
+- **API Integration:** Leverages the Art Institute of Chicago's REST API.
+- **Image Handling:** Implements the **IIIF (International Image Interoperability Framework)** standard to serve dynamically resized images (thumbnails vs. high-res).
+- **Asynchronous JS:** Uses `async/await` and robust error handling to ensure a smooth user experience even on slow connections.
+- **Performance Tuning:** Utilizes the `fields` parameter in API queries to minimize JSON overhead.
 
-During the development of this project, I tackled several key challenges:
-- **API Field Filtering:** Learned how to use the `fields` parameter to request only the necessary data, significantly reducing the JSON payload size.
-- **Handling Pagination:** Implemented state management for page numbers and search terms to provide a continuous browsing experience.
-- **Image API Standards:** Integrated the IIIF (International Image Interoperability Framework) URL structure to serve images at specific resolutions.
-- **Code Quality:** Adhered to strict linting rules regarding line length, variable scoping, and clean syntax.
+## 📖 Development Process
 
-## 🔧 Installation
+This project was built as an exercise in clean code and performance optimization. Key milestones included:
+1. **Refactoring from Dutch to English** to meet professional industry standards.
+2. **Solving Linting Challenges:** Ensuring zero trailing spaces and maintaining a maximum line length of 120 characters for better readability.
+3. **State Management:** Correctly handling search terms and page tracking to prevent UI glitches during rapid searching.
 
-No installation required! Just clone the repository and open `index.html` in your browser.
+## 🔧 Local Setup
 
-```bash
-git clone [https://github.com/YOUR_USERNAME/art-institute-search.git](https://github.com/YOUR_USERNAME/art-institute-search.git)
-cd art-institute-search
-open index.html
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/xxlis/art-institute-search.git](https://github.com/xxlis/art-institute-search.git)
