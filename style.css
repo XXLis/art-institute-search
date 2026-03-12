@@ -1,0 +1,69 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+input {
+    width: 60%;
+    padding: 8px;
+    border-radius: 20px;
+    border: 1px solid black;
+    text-align: center;
+}
+
+.kunst-item {
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.kunst-item h2 a {
+    color: #4a69bd;
+    text-decoration: underline;
+}
+
+.thumbnail {
+    display: block;
+    margin: 10px 0;
+    max-width: 150px;
+    border: 1px solid #ddd;
+}
+
+.header-info p {
+    margin: 5px 0;
+    font-size: 0.95rem;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid black;
+    margin-top: 20px;
+}
+
+.grote-foto {
+    max-width: 100%;
+    height: auto;
+    margin: 15px 0;
+    display: block;
+    border: 1px solid #ccc;
+}
+
+details {
+    margin: 10px 0;
+    cursor: pointer;
+    background: #f9f9f9;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+summary {
+    font-weight: bold;
+    color: #4a69bd;
+}
